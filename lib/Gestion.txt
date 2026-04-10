@@ -1,0 +1,18 @@
+--------------------------------------------------------------
+Gestion.txt - 2024-05-16 12:16:10
+--------------------------------------------------------------
+
+Le matricule de la personne est : 4, son nom est : none, son prenom est : none, il est de sexe : Unknown, sa date de naissance est : 2024-05-16, est-ce-que cette personne est vivante ? : Oui.
+ Le nombre d'employe attitrer est de : 0, celui-ci travaille dans le secteur : null.
+ Il a un total de 0 projets lui etant attitre par les administrateurs, voici le nom des projets en cours : [null, null, null].
+
+
+Le matricule de la personne est : 4, son nom est : none, son prenom est : none, il est de sexe : Unknown, sa date de naissance est : 2024-05-16, est-ce-que cette personne est vivante ? : Oui.
+ Le nombre d'employe attitrer est de : 0, celui-ci travaille dans le secteur : null.
+ Il a un total de 0 projets lui etant attitre par les administrateurs, voici le nom des projets en cours : [null, null, null].
+
+
+Le matricule de la personne est : 4, son nom est : asdas, son prenom est : asdads, il est de sexe : M, sa date de naissance est : 1213-01-31, est-ce-que cette personne est vivante ? : Oui.
+ Le nombre d'employe attitrer est de : 10, celui-ci travaille dans le secteur : Hey ebn.
+ Il a un total de 3 projets lui etant attitre par les administrateurs, voici le nom des projets en cours : [Lol, lol 2, lol 3].
+

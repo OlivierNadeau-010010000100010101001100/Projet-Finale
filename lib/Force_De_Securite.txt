@@ -1,0 +1,23 @@
+--------------------------------------------------------------
+Force_De_Securite.txt - 2024-05-16 12:16:10
+--------------------------------------------------------------
+
+Le matricule de la personne est : 1, son nom est : none, son prenom est : none, il est de sexe : Unknown, sa date de naissance est : 2024-05-16, est-ce-que cette personne est vivante ? : Oui.
+ Le grade de ce survivant est : Private, son arme est : poings, son poste est : Agent de sécurité, il a servis : 0 annee dans les forces de securite.
+ Il a recu un total de : 0 plaintes.
+
+
+Le matricule de la personne est : 2, son nom est : none, son prenom est : none, il est de sexe : Unknown, sa date de naissance est : 2024-05-16, est-ce-que cette personne est vivante ? : Oui.
+ Le grade de ce survivant est : Private, son arme est : poings, son poste est : Agent de sécurité, il a servis : 0 annee dans les forces de securite.
+ Il a recu un total de : 0 plaintes.
+
+
+Le matricule de la personne est : 4, son nom est : none, son prenom est : none, il est de sexe : Unknown, sa date de naissance est : 2024-05-16, est-ce-que cette personne est vivante ? : Oui.
+ Le grade de ce survivant est : Private, son arme est : poings, son poste est : Agent de sécurité, il a servis : 0 annee dans les forces de securite.
+ Il a recu un total de : 0 plaintes.
+
+
+Le matricule de la personne est : 4, son nom est : none, son prenom est : none, il est de sexe : Unknown, sa date de naissance est : 2026-04-10, est-ce-que cette personne est vivante ? : Oui.
+ Le grade de ce survivant est : Private, son arme est : poings, son poste est : Agent de sécurité, il a servis : 0 annee dans les forces de securite.
+ Il a fait un total de : 0sorties , son nombre de victimes est : 0, les matricule suivants sont sous ses ordres : [0, 0, 0, 0, 0].
+
